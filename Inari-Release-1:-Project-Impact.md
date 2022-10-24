@@ -26,9 +26,8 @@ I was responsible for creating the level of the playable demo of our game as wel
 
 Inari (the player character) is 3 tiles high and 1 tile wide, so Inari cannot go under 1 or 2 tiles high, however in the future we will likely have a slide or crawl that will allow the player to go under this height. 
 
-This is the initial tile test level I used to establish the metrics. 
 
-[This is the initial tile test level I used to determine the metrics.](https://user-images.githubusercontent.com/72125709/197559092-3788e079-69de-4687-ae8e-2b478e847de5.mp4)
+[This is the initial tile test level I used to determine the metrics.](https://user-images.githubusercontent.com/72125709/197559092-3788e079-69de-4687-ae8e-2b478e847de5.mp4) Inari's standard jump is 4 tiles high, while a double-jump is 2 tiles high, so Inari can get up anywhere that is 6 tiles high without using a wall-jump. I felt that the double-jump should mostly be used for additional air-time rather than being a second jump, so that way wall-jumps are more important for getting the player up to higher places. The dash is 12 tiles long which greatly helps with our goal for the game feeling fast-paced, and can be used as both an attack and helping Inari reach places that are otherwise unreachable with just a jump and double-jump. 
 
 
 
