@@ -55,8 +55,9 @@ The player then has to climb what is meant to resemble as a tall Japanese tower,
 This part of the level is very "open" with lots of optional spots the player can go to rather than being linear, meant to replicate Dust's very open and non-linear level design, but in the future the levels will be more focused and linear as our game is not focused on exploration. There are what looks like death pits, but that's due to the camera not going as low as it should (something we figured out how to fix). The game doesn't have death pits since we want it to be more combat-focused rather than dying from failed jumps, so if the player does fall into any of the pits in the level they can simply jump out. Throughout the level there's more Bakeneko enemies than Kappa enemies who only appear occasionally, which is them being both intentionally and unintentionally stronger in the demo, as they do twice as much damage to the player than the Bakeneko, but also always attack before they die which is a glitch.
 
 
+[Level Part 3 (video)](https://user-images.githubusercontent.com/72125709/197574980-51023456-185c-4a52-8e94-259cee59ef4d.mp4)
 
-
+After the player leaves the underground area and has to wall-jump to the outside of the well, there is one last combat-focused area where the camera is zoomed in since I thought it would make sense to go from a platform-focused area into a combat-focused area. Having these zoomed in spots will be important for allowing the player to see the characters and art up closer. There are three checkpoints in the level: one after the second screen transition, one before the well and one in the middle of the underground area that are not shown in the videos. 
 
 
 
