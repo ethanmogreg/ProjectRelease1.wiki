@@ -16,6 +16,8 @@ The script makes enemies follow the player if they are within the "chase distanc
 
 [Enemy Hit-stun](https://user-images.githubusercontent.com/72125709/197553364-78745385-d4c7-4e6c-a707-9d9b75e6d6be.mp4)
 
+We decided that we thought the game would be better fit as a 2D hack-and-slash platformer similar to [Dust: An Elysian Tail](https://store.steampowered.com/app/236090/Dust_An_Elysian_Tail/)
+
 
 
 
