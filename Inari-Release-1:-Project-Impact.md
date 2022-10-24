@@ -46,7 +46,7 @@ The player then has to fight some more Bakeneko enemies, and there are 2 platfor
 
 
 
-### [Level Part 2 (video)][(https://user-images.githubusercontent.com/72125709/197566229-5e1a917f-cbd7-4fd9-b827-81c0f5a0dce7](https://user-images.githubusercontent.com/72125709/197574980-51023456-185c-4a52-8e94-259cee59ef4d.mp4).mp4)
+### [Level Part 2 (video)](https://user-images.githubusercontent.com/72125709/197566229-5e1a917f-cbd7-4fd9-b827-81c0f5a0dce7](https://user-images.githubusercontent.com/72125709/197574980-51023456-185c-4a52-8e94-259cee59ef4d.mp4)
 
 
 
