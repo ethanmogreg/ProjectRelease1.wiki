@@ -4,7 +4,7 @@ Inari is a 2D hack-and-slash platformer created as a capstone project by student
 
 ## Enemies
 
-### [Enemy Follow AI](https://user-images.githubusercontent.com/72125709/197544146-6fec5e14-267b-4e11-9fa6-b6c5fd17f434.mp4)
+### [Enemy Follow AI (video)](https://user-images.githubusercontent.com/72125709/197544146-6fec5e14-267b-4e11-9fa6-b6c5fd17f434.mp4)
 
 Initially the game was designed to be a beat 'em up, so I wrote a script to replicate enemy behavior in that genre. The game I was basing it off the most is [Fight'N Rage](https://store.steampowered.com/app/674520/FightN_Rage/), I noticed enemies in the game generally stay still until the player goes within a certain distance of them, which they then follow the player. 
 
@@ -14,7 +14,7 @@ Example of enemies in Fight'N Rage staying still before player comes within a ce
 
 The script makes enemies follow the player if they are within the "chase distance," they also have a stop distance so they stop at a certain point in front of the player so they don't push the player. They also freeze if they are hit by the player's attack which makes them stop for a default of 0.2 seconds, this allows for combos when the enemies are hit while frozen, which is an essential part of the genre.
 
-### [Enemy Hit-stun](https://user-images.githubusercontent.com/72125709/197553364-78745385-d4c7-4e6c-a707-9d9b75e6d6be.mp4)
+### [Enemy Hit-stun (video)](https://user-images.githubusercontent.com/72125709/197553364-78745385-d4c7-4e6c-a707-9d9b75e6d6be.mp4)
 
 We decided that we thought the game would be better fit as a 2D hack-and-slash platformer similar to [Dust: An Elysian Tail](https://store.steampowered.com/app/236090/Dust_An_Elysian_Tail/) than as a beat 'em up, which meant the enemies going to location of the player wouldn't work for grounded enemies, but adding rigidbody 2D and gravity to the enemies prevented them from following the player in the air. However, once we add flying enemies we will likely not add gravity to them, at the moment the player has no threats or obstacles by being in the air so having enemies that can challenge the player in the air will be a needed change. 
 
@@ -27,10 +27,10 @@ I was responsible for creating the level of the playable demo of our game as wel
 Inari (the player character) is 3 tiles high and 1 tile wide, so Inari cannot go under 1 or 2 tiles high, however in the future we will likely have a slide or crawl that will allow the player to go under this height. 
 
 
-### [This is the initial tile test level I used to determine the metrics.](https://user-images.githubusercontent.com/72125709/197559092-3788e079-69de-4687-ae8e-2b478e847de5.mp4)
+### [Metrics test level (video)](https://user-images.githubusercontent.com/72125709/197559092-3788e079-69de-4687-ae8e-2b478e847de5.mp4)
 Inari's standard jump is 4 tiles high, while a double-jump is 2 tiles high, so Inari can get up anywhere that is 6 tiles high without using a wall-jump. I felt that the double-jump should mostly be used for additional air-time rather than being used as a a second jump, so that way wall-jumps are more important for getting the player up to higher places. The dash is 12 tiles long which greatly helps with our goal for the game feeling fast-paced, and can be used as both an attack and helping Inari reach places that are otherwise unreachable with just a jump and double-jump. The white tiles in the video are tagged as ground while the black tiles are tagged as walls, originally the player could only wall-jump on tiles tagged as "walls" but this caused some problems so we no longer use the tiles this way and all of the tiles for our first playable level was tagged as only ground. 
  
-###  [Checkpoints](https://user-images.githubusercontent.com/72125709/197562934-f79b9742-c603-4796-8621-a1737d914d3a.mp4)
+###  [Checkpoints (video)](https://user-images.githubusercontent.com/72125709/197562934-f79b9742-c603-4796-8621-a1737d914d3a.mp4)
 After having the metrics figured out and having killable enemies who also attack the player, we needed checkpoints for our level. I had it so the colliders for the checkpoints are turned off after the player comes in contact with them, so they will always transform to the most recent checkpoint they collided with, and cannot re-collide with a checkpoint or previous checkpoints. The checkpoint colliders for the first playable go up high enough to where they are unavoidable by the player. After implementing checkpoints I could then move on to create the playable level. 
 
 ![zoomedoutlevel](https://user-images.githubusercontent.com/72125709/197564272-8565adf9-9b72-4d9b-83e5-5df314676104.png)
@@ -38,7 +38,7 @@ After having the metrics figured out and having killable enemies who also attack
 This is what the full level looks like in the scene view. Unlike the tile testing level which was strictly for testing metrics, I wanted the demo to resemble how our first level(s) will end up looking like. Our idea for the first level was to have Inari running across rooftops of a Japanese village that was invaded by demons, I tried to make the first part of the demo level show how that might play. One thing that I wanted to include in the level but didn't are ramps, I decided not to include them since using dash on them sends the players flying which is not something we want to happen. But having ramps would help out with having verticality in the level that can be walked up rather than only jumped up. 
 
 
-### [This video shows the first part of the level](https://user-images.githubusercontent.com/72125709/197566229-5e1a917f-cbd7-4fd9-b827-81c0f5a0dce7.mp4)
+### [Level Part 1 (video)](https://user-images.githubusercontent.com/72125709/197566229-5e1a917f-cbd7-4fd9-b827-81c0f5a0dce7.mp4)
 
 The first part of the level teaches the player the basic controls- first starting out with a simple 4-tile high jump, then a very low-risk enemy encounter where they experience combat for the first time. Next there is (what is supposed to be) a 7-tile tall house, which is just out of reach for a jump and wall-jump which is 6 tiles high, requiring the player to use their wall-jump to advance. This is where I set the first camera change as the camera shouldn't be so close up when there is platforming required, but strictly combat-focused areas are zoomed in. I realize that in the demo level, I should have included something that requires the dash to advance, as many players who play-tested quickly forgot the dash was in the game after using it once, even though it's something we want used very often, which is why I had it cost only 1 energy, while the player can recover 5 energy after killing an enemy. 
 
