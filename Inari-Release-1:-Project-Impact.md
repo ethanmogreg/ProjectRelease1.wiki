@@ -57,8 +57,7 @@ This part of the level is very "open" with lots of optional spots the player can
 
 [Level Part 3 (video)](https://user-images.githubusercontent.com/72125709/197574980-51023456-185c-4a52-8e94-259cee59ef4d.mp4)
 
-After the player leaves the underground area and has to wall-jump to the outside of the well, there is one last combat-focused area where the camera is zoomed in since I thought it would make sense to go from a platform-focused area into a combat-focused area. Having these zoomed in spots will be important for allowing the player to see the characters and art up closer. There are three checkpoints in the level: one after the second screen transition, one before the well and one in the middle of the underground area that are not shown in the videos. 
-
+After the player leaves the underground area and has to wall-jump to the outside of the well, there is one last combat-focused area where the camera is zoomed in since I thought it would make sense to go from a platform-focused area into a combat-focused area. Having these zoomed in spots will be important for allowing the player to see the characters and art up closer. There are three checkpoints in the level: one after the second screen transition, one before the well and one in the middle of the underground area that are not shown in the videos but can be seen in the above screenshot of the level as the colliders that go up high. Overall the goal of the demo level was to provide players with the basic gameplay experience for a few minutes, and it is certainly lacking in polish compared to what we want the real levels to be like. But I think the demo level was important to learn from, and what things we do or don't want to put in the final levels. 
 
 
 
