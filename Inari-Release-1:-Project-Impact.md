@@ -14,7 +14,7 @@ Example of enemies in Fight'N Rage staying still before player comes within a ce
 
 The script makes enemies follow the player if they are within the "chase distance," they also have a stop distance so they stop at a certain point in front of the player so they don't push the player. They also freeze if they are hit by the player's attack which makes them stop for a default of 0.2 seconds, this allows for combos when the enemies are hit while frozen, which is an essential part of the genre.
 
-[Enemy Hit-stun](https://user-images.githubusercontent.com/72125709/197553364-78745385-d4c7-4e6c-a707-9d9b75e6d6be.mp4)
+### [Enemy Hit-stun](https://user-images.githubusercontent.com/72125709/197553364-78745385-d4c7-4e6c-a707-9d9b75e6d6be.mp4)
 
 We decided that we thought the game would be better fit as a 2D hack-and-slash platformer similar to [Dust: An Elysian Tail](https://store.steampowered.com/app/236090/Dust_An_Elysian_Tail/) than as a beat 'em up, which meant the enemies going to location of the player wouldn't work for grounded enemies, but adding rigidbody 2D and gravity to the enemies prevented them from following the player in the air. However, once we add flying enemies we will likely not add gravity to them, at the moment the player has no threats or obstacles by being in the air so having enemies that can challenge the player in the air will be a needed change. 
 
@@ -28,10 +28,9 @@ Inari (the player character) is 3 tiles high and 1 tile wide, so Inari cannot go
 
 
 ### [This is the initial tile test level I used to determine the metrics.](https://user-images.githubusercontent.com/72125709/197559092-3788e079-69de-4687-ae8e-2b478e847de5.mp4)
-
 Inari's standard jump is 4 tiles high, while a double-jump is 2 tiles high, so Inari can get up anywhere that is 6 tiles high without using a wall-jump. I felt that the double-jump should mostly be used for additional air-time rather than being used as a a second jump, so that way wall-jumps are more important for getting the player up to higher places. The dash is 12 tiles long which greatly helps with our goal for the game feeling fast-paced, and can be used as both an attack and helping Inari reach places that are otherwise unreachable with just a jump and double-jump. The white tiles in the video are tagged as ground while the black tiles are tagged as walls, originally the player could only wall-jump on tiles tagged as "walls" but this caused some problems so we no longer use the tiles this way and all of the tiles for our first playable level was tagged as only ground. 
  
-###  [Checkpoints](https://user-images.githubusercontent.com/72125709/197562934-f79b9742-c603-4796-8621-a1737d914d3a.mp4). 
+###  [Checkpoints](https://user-images.githubusercontent.com/72125709/197562934-f79b9742-c603-4796-8621-a1737d914d3a.mp4)
 After having the metrics figured out and having killable enemies who also attack the player, we needed checkpoints for our level. I had it so the colliders for the checkpoints are turned off after the player comes in contact with them, so they will always transform to the most recent checkpoint they collided with, and cannot re-collide with a checkpoint or previous checkpoints. The checkpoint colliders for the first playable go up high enough to where they are unavoidable by the player. After implementing checkpoints I could then move on to create the playable level. 
 
 ![zoomedoutlevel](https://user-images.githubusercontent.com/72125709/197564272-8565adf9-9b72-4d9b-83e5-5df314676104.png)
