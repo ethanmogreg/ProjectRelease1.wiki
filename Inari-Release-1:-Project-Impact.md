@@ -1,11 +1,11 @@
 # Overview
 
-Inari is a 2D hack-and-slash platformer created as a capstone project by students at Columbia College Chicago. This goes into my contributions for the first playable release of our project, as it was the project I had the biggest impact on so far in the class. 
+Inari is a 2D hack-and-slash platformer created as a capstone project by students at Columbia College Chicago. This goes into my contributions for the first playable release of our project, as it was the project I had the biggest impact on so far in the class. I was involved in enemy behavior, hit-stun, checkpoints, determining metrics and level creation using tiles. 
 
 # Enemies
 
 
 [Enemy Follow AI](https://user-images.githubusercontent.com/72125709/197544146-6fec5e14-267b-4e11-9fa6-b6c5fd17f434.mp4)
 
-Initially the game was designed to be a beat 'em up, so I wrote a script to replicate enemy behavior in that genre. The game I was basing it off the most is [Fight'N Rage](https://store.steampowered.com/app/674520/FightN_Rage/)
+Initially the game was designed to be a beat 'em up, so I wrote a script to replicate enemy behavior in that genre. The game I was basing it off the most is [Fight'N Rage](https://store.steampowered.com/app/674520/FightN_Rage/), I noticed enemies in the game generally stay still until the player goes within a certain distance of them, which they then follow the player. The script makes enemies follow the player if they are within the "chase distance," they also have a stop distance so they stop at a certain point in front of the player so they don't push the player. They also stop if they are hit by the player's attack which makes them stop for a default of 
 
