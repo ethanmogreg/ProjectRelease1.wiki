@@ -1,6 +1,6 @@
 # Overview
 
-Inari is a 2D hack-and-slash platformer created as a capstone project by students at Columbia College Chicago. The repo can be found [here.](https://github.com/karenspriggs/INARI) The game is also playable on [Itch](https://bentocat.itch.io/inari)  This goes into my contributions for the first playable release of our project, as it was the project I had the biggest impact on so far in the class. I was involved in enemy behavior, hit-stun, checkpoints, determining metrics and level creation using tiles. 
+Inari is a 2D hack-and-slash platformer created as a capstone project by students at Columbia College Chicago. The repo can be found [here.](https://github.com/karenspriggs/INARI) The game is also playable on [Itch](https://bentocat.itch.io/inari). This goes into my contributions for the first playable release of our project, as it was the project I had the biggest impact on so far in the class. I was involved in enemy behavior, hit-stun, checkpoints, determining metrics and level creation using tiles. 
 
 ## Enemies
 
